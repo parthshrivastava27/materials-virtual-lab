@@ -1,0 +1,24 @@
+{
+    "model_name": "XGBoost Concrete Strength Predictor",
+    "version": "1.0.0",
+    "features": [
+        "cement",
+        "blast_furnace_slag",
+        "fly_ash",
+        "water",
+        "superplasticizer",
+        "coarse_aggregate",
+        "fine_aggregate",
+        "water_cement_ratio",
+        "total_binder",
+        "binder_ratio",
+        "aggregate_ratio",
+        "log_age"
+    ],
+    "target": "compressive_strength_MPa",
+    "test_r2": 0.9376,
+    "cv_mean_r2": 0.9344,
+    "cv_std": 0.0092,
+    "training_rows": 804,
+    "notes": "age column log-transformed as log_age. water_cement_ratio, total_binder, binder_ratio, aggregate_ratio are engineered features."
+}
